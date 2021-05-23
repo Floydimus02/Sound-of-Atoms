@@ -1,0 +1,7 @@
+[requires]
+python_version = "3.7.5"
+
+[packages]
+python-twitter = "*"
+apscheduler = "*"
+spotipy = "*"
