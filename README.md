@@ -41,3 +41,7 @@ spotify_client_secret=
 
 Now you satisfy the requirements, you need to set up the API keys, and the time delay. Generate the API keys
 from twitter and put them in their corresponding places in the config. Also, choose a time delay.
+
+## Credits:
+- Programmed by [TheAbbie](https://theabbie.github.io/) 🇮🇳
+- Original idea by and maintainer of this repository [Floydimus](https://www.prismo.net/)
