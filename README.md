@@ -133,7 +133,7 @@ Keep `config` to yourself. It holds your keys, and Git is set to ignore it.
 |---|---|---|
 | [TheAbbie](https://theabbie.github.io/) | Programming | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
 | [Jacob Garby](https://github.com/j4cobgarby) | Code reused from [Thank You Wikipedia](https://github.com/Floydimus02/Thank-You-Wikipedia) | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
-| [Floydimus](https://www.prismo.net/) | Original idea and maintenance | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
+| [Floydimus](https://butwhy.wtf/) | Original idea and maintenance | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
 
 ### Built with
 
@@ -153,14 +153,14 @@ Keep `config` to yourself. It holds your keys, and Git is set to ignore it.
 
 [![Licence: AGPL-3.0](https://img.shields.io/badge/Licence-AGPL--3.0-9BF6FF)](https://www.gnu.org/licenses/agpl-3.0.html)
 
-Copyright (C) 2018 to 2026 [TheAbbie](https://theabbie.github.io/), [Jacob Garby](https://github.com/j4cobgarby) and [Floydimus](https://www.prismo.net/).
+Copyright (C) 2018 to 2026 [TheAbbie](https://theabbie.github.io/), [Jacob Garby](https://github.com/j4cobgarby) and [Floydimus](https://butwhy.wtf/).
 
 **You can** use, study, change, share and sell Sound of Atoms.
 
 **You must**, if you share it or host a modified version for others:
 
 - offer the full source under the same licence
-- keep the credit to TheAbbie, Jacob Garby and Floydimus in the code
+- keep the credit to TheAbbie, Jacob Garby and [Floydimus](https://butwhy.wtf/) in the code
 - say what you changed
 
 **Third-party parts** keep their own licences, listed under [Credits](#credits).

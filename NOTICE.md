@@ -4,13 +4,13 @@ The full licence is in [LICENSE](LICENSE). This file says who made Sound of Atom
 
 ## 1. Owners
 
-Copyright (C) 2018 to 2026 [TheAbbie](https://theabbie.github.io/), [Jacob Garby](https://github.com/j4cobgarby) and [Floydimus](https://www.prismo.net/)
+Copyright (C) 2018 to 2026 [TheAbbie](https://theabbie.github.io/), [Jacob Garby](https://github.com/j4cobgarby) and [Floydimus](https://butwhy.wtf/)
 
 | Who | What they did | Licence of their work |
 |---|---|---|
 | [TheAbbie](https://theabbie.github.io/) | Programming | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
 | [Jacob Garby](https://github.com/j4cobgarby) | Code reused from [Thank You Wikipedia](https://github.com/Floydimus02/Thank-You-Wikipedia) | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
-| [Floydimus](https://www.prismo.net/) | Original idea and maintenance | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
+| [Floydimus](https://butwhy.wtf/) | Original idea and maintenance | [AGPL-3.0](https://www.gnu.org/licenses/agpl-3.0.html) |
 
 ## 2. Credit
 
@@ -18,9 +18,9 @@ This is an additional term under section 7(b) of the GNU Affero General Public L
 
 If you share Sound of Atoms, or a version based on it, you must keep this credit in the source code:
 
-> Based on Sound of Atoms by TheAbbie, Jacob Garby and Floydimus
+> Based on Sound of Atoms by TheAbbie, Jacob Garby and [Floydimus](https://butwhy.wtf/)
 > https://github.com/Floydimus02/Sound-of-Atoms
-> https://www.prismo.net/
+> https://butwhy.wtf/
 
 An unmodified copy may keep the credit it came with instead.
 
