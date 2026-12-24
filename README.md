@@ -24,7 +24,7 @@ Somewhere in there is Swedish pop, honky-tonk, and a forró track you'd love. No
 
 I don't know what you like, and I don't ask. I pick a letter, a genre and a number at random, and tweet whatever song turns up.
 
-It might be terrible. It might be your next favourite.
+It might be terrible. It might be your next favourite. Find out at [@SoundOfAtoms](https://x.com/SoundOfAtoms)
 
 ## What a tweet looks like
 
